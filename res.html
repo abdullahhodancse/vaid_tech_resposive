@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>template</title>
+    <link rel="stylesheet" href="res.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"/> -->
+     <!-- <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/> -->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+ <nav class="navbar navbar-expand-lg navbar-blue"> <!-- nav ber e normally ai code likha hoy reason holo boro screeen e boro dekhabe,r color  <nav class="navbar navbar-extension-lg nabvar-bkue"  --> 
+     
+    <div class="container">
+
+        <a class="navbar-brand" href="#">My Website</a>   
+        <!-- ai kahne brand name predefined key word,, -->
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>  <!-- aita likha hoice karon  screen choto korle toggle dekhabe -->
+        
+        <div class="collapse navbar-collapse" id="navbarNav">  
+            <!-- এই div এর ভিতরের menu items ছোট স্ক্রিনে collapse থাকবে এবং হ্যামবার্গার বাটন চাপলে দেখা যাবে। -->
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#slider">Slider</a></li>
+                <li class="nav-item"><a class="nav-link" href="#cards">Cards</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<section class="text"> 
+      <!-- section mane holo kaj ta ke vag kore nilam -->
+    <div class="container">
+        <div class="row align-items-center">
+           
+            <div class="col-lg-6 mb-4 mb-lg-0">  <!-- pora div take maj borabor vag kore ,,,,jokhon display choto hoy then 2 ta div er majkhane ekto faka thakbe -->
+                
+                <h1 class="display-4">Welcome to Rohim E-Shop</h1>
+                <p class="lead">We provide high-quality solutions to help your business grow. 
+                Our team is dedicated to delivering the best services tailored to your needs.</p>
+                <a href="#contact" class="btn btn-primary">Get Started</a> <!-- button niya kaj -->
+                
+            </div>
+           
+            <div class="col-lg-6">  <!-- baki ordek ai jaigay -->
+                
+                <!-- <img src="The-Ecommerce-Business-Model-Explained" alt="Professional Image"> -->
+                <img src="image/The-Ecommerce-Business-Model-Explained.jpg" alt="Professional Image">
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+ <section class="swiper-section py-5">  <!-- upore anbong nice 5 px gap thakbe -->
+   
+    <div class="container">
+        <h2 class="mb-4 text-center">Our Services</h2>
+        <!-- Swiper -->
+         <!-- <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="https://via.placeholder.com/400x300" alt="Slide 1" class="img-fluid rounded">
+                    <h5 class="mt-2 text-center">Service 1</h5>
+                </div>
+                <div class="swiper-slide">
+                    <img src="https://via.placeholder.com/400x300" alt="Slide 2" class="img-fluid rounded">
+                    <h5 class="mt-2 text-center">Service 2</h5>
+                </div>
+                <div class="swiper-slide">
+                    <img src="https://via.placeholder.com/400x300" alt="Slide 3" class="img-fluid rounded">
+                    <h5 class="mt-2 text-center">Service 3</h5>
+                </div>
+                <!-- Add more slides as needed -->
+            </div>
+             <!-- Navigation buttons  -->
+            <!-- <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+             
+            <div class="swiper-pagination"></div>  --> 
+
+    <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="image/Article_e-com_sep-1-800x547.webp" class="img1"></div>
+      <div class="swiper-slide"><img src="image/Article_e-com_sep-1-800x547.webp" class="img1"></div>
+      <div class="swiper-slide"><img src="image/The-Ecommerce-Business-Model-Explained.jpg" class="img1"></div>
+      
+    </div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+        </div> 
+     </div>
+     
+</section> 
+
+
+
+
+<section id="info-cart" class="py-5">
+    <div class="container">
+        <h2 class="mb-4 text-center">Our Products</h2>
+        <div class="row g-4"> <!-- mane 4px ta faka thakbe  -->
+           
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 text-center shadow-sm">
+                    <img src="image/Article_e-com_sep-1-800x547.webp" class="card-img-top" alt="Product 1">
+                    <div class="card-body">
+                        <h5 class="card-title">Product 1</h5>
+                        <p class="card-text">This is a short description of Product 1.</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 text-center shadow-sm">
+                    <img src="image/Article_e-com_sep-1-800x547.webp" class="card-img-top" alt="Product 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Product 2</h5>
+                        <p class="card-text">This is a short description of Product 2.</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 text-center shadow-sm">
+                    <img src="image/Article_e-com_sep-1-800x547.webp" class="card-img-top" alt="Product 3">
+                    <div class="card-body">
+                        <h5 class="card-title">Product 3</h5>
+                        <p class="card-text">This is a short description of Product 3.</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+
+
+<div class="text-center my-5">
+    <button id="contactBtn" class="btn btn-primary btn-lg">Contact Us</button>
+</div>
+
+
+
+<!-- Contact Modal -->
+<div class="modal fade" id="contactModal"   aria-hidden="true">    <!-- modal fade mane holo ekta effect  r  aria-hidden="true"aita mane holo modal ta lukano thakbe -->
+    
+   <div class="modal-dialog"> <!-- eha modal er main structure  -->
+   
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="contactModalLabel">Contact Us</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="contactForm">
+          <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" class="form-control" id="name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container text-md-left">
+        <div class="row text-md-left">
+
+            <!-- About Section -->
+            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">My Website</h5>
+                <p>We provide high-quality solutions to help your business grow. Our team is dedicated to delivering the best services tailored to your needs.</p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Quick Links</h5>
+                <p><a href="#home" class="text-white text-decoration-none">Home</a></p>
+                <p><a href="#slider" class="text-white text-decoration-none">Services</a></p>
+                <p><a href="#info-cart" class="text-white text-decoration-none">Products</a></p>
+                <p><a href="#contact" class="text-white text-decoration-none">Contact</a></p>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Contact</h5>
+                <p><i class="bi bi-house-fill me-2"></i> 123 Street, City, Country</p>
+                <p><i class="bi bi-envelope-fill me-2"></i> info@example.com</p>
+                <p><i class="bi bi-telephone-fill me-2"></i> +123 456 7890</p>
+                <p><i class="bi bi-printer-fill me-2"></i> +123 456 7891</p>
+            </div>
+
+            <!-- Social Media -->
+            <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Follow Us</h5>
+                <a href="#" class="text-white me-4"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-white me-4"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="text-white me-4"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-white me-4"><i class="bi bi-linkedin"></i></a>
+            </div>
+
+        </div>
+
+        <hr class="mb-4">
+        <div class="row align-items-center">
+            <div class="col-md-7 col-lg-8">
+                <p>© 2025 Rohim Shop. All rights reserved.</p>
+            </div>
+            <div class="col-md-5 col-lg-4">
+                <p class="text-end">Developed with  by Vaid Tech Services </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+
+
+<!-- <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script> -->
+ <!-- <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script> -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+ <script src="res.js"></script>   
+</body>
+</html>
